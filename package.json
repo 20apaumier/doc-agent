@@ -1,0 +1,20 @@
+{
+  "name": "doc-agent",
+  "version": "0.1.0",
+  "description": "Reusable GitHub Action to generate docs and publish to GitHub Pages",
+  "main": "dist/index.js",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "echo \"no lint configured\""
+  },
+  "dependencies": {
+    "@actions/core": "^1.10.1",
+    "@actions/github": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "typescript": "^5.5.4"
+  }
+}

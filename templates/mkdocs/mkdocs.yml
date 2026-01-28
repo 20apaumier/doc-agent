@@ -1,0 +1,25 @@
+site_name: "{{SITE_NAME}}"
+site_url: ""
+docs_dir: "docs"
+site_dir: "{{SITE_DIR}}"
+use_directory_urls: true
+nav:
+  - Overview: index.md
+  - README: readme.md
+  - Updates:
+      - By date: updates/index.md
+      - By label: updates/by-label.md
+  - Meta: meta.md
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - content.code.copy
