@@ -1,5 +1,5 @@
 name: doc-agent
-description: Generate a documentation site and publish to GitHub Pages
+description: Take your source code and automatically generate a documentation site and publish to GitHub Pages
 inputs:
   publish_dir:
     description: Directory for mkdocs site output
