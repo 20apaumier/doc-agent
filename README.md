@@ -29,7 +29,7 @@ jobs:
   docs:
     runs-on: ubuntu-latest
     steps:
-      - uses: yourorg/doc-agent@v1
+      - uses: 20apaumier/doc-agent@v1.0.1
         with:
           docs_title: ${{ github.repository }} Docs
         env:
