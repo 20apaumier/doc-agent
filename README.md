@@ -36,6 +36,9 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
 ```
 
+## GitHub Pages setup
+In the target repo, go to **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+
 ## Inputs
 | Name | Default | Description |
 | --- | --- | --- |
