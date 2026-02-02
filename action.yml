@@ -54,6 +54,11 @@ runs:
       uses: actions/setup-node@v4
       with:
         node-version: 20
+    - name: Install action deps
+      shell: bash
+      run: |
+        cd "${{ github.action_path }}"
+        npm ci --omit=dev
     - name: Setup Python
       uses: actions/setup-python@v5
       with:
